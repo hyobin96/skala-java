@@ -1,0 +1,34 @@
+# MariaDB / MySQL data & logs
+*.err
+*.log
+*.pid
+*.sock
+*.sql
+*.sql.gz
+
+# Common data directories
+data/
+mysql/
+ibdata1
+ib_logfile*
+ibtmp1
+aria_log*
+aria_log_control
+
+# InnoDB files
+*.ibd
+*.frm
+*.MAI
+*.MAD
+
+# Backup/dumps
+backup/
+dumps/
+
+# env
+*env
+*.env
+*.yaml
+
+# macOS Finder
+*.DS_Store

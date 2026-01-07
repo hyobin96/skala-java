@@ -3,3 +3,23 @@
 
 # Ignore Gradle build output directory
 build
+
+# Java build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Gradle caches and outputs
+.gradle/
+build/
+**/build/
+
+# IDE files (IntelliJ/VS Code/Eclipse)
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/

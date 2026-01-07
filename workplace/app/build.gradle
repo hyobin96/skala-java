@@ -8,6 +8,7 @@
 plugins {
     // Apply the application plugin to add support for building a CLI application in Java.
     id 'application'
+    id 'java'
 }
 
 repositories {
@@ -23,6 +24,13 @@ dependencies {
 
     // This dependency is used by the application.
     implementation libs.guava
+
+    // MariaDB JDBC 드라이버
+    implementation 'org.mariadb.jdbc:mariadb-java-client:3.5.6'
+    // JWT 라이브러리 추가
+    implementation 'com.auth0:java-jwt:4.4.0'
+    // 비밀번호 해시용 jBCrypt
+    implementation 'org.mindrot:jbcrypt:0.4'
 }
 
 // Apply a specific Java toolchain to ease working on different environments.
@@ -34,7 +42,7 @@ java {
 
 application {
     // Define the main class for the application.
-    mainClass = 'workplace.App'
+    mainClass = 'workplace.SimpleAuthServer'
 }
 
 tasks.named('test') {
@@ -47,4 +55,9 @@ tasks.named('test') {
 tasks.register('runDbExample', JavaExec) {
     classpath = sourceSets.main.runtimeClasspath
     mainClass = 'workplace.DbExample'
+}
+
+tasks.register('runSimpleAuthServer', JavaExec) {
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'workplace.SimpleAuthServer'
 }

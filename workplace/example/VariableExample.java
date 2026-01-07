@@ -9,6 +9,7 @@ public class VariableExample {
         System.out.println(age);
         System.out.println(height);
         System.out.println(isStudent);
-System.out.println(name);
+        System.out.println(grade);
+        System.out.println(name);
     }
 }
